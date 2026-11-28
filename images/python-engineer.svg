@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" fill="none">
+  <defs>
+    <linearGradient id="bgPy" x1="0" y1="0" x2="400" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2149"/>
+      <stop offset="55%" stop-color="#0E336E"/>
+      <stop offset="100%" stop-color="#0485E8"/>
+    </linearGradient>
+    <linearGradient id="glowPy" x1="60" y1="40" x2="340" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#01DEF9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#01ACFA" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="shirtPy" x1="110" y1="280" x2="290" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0485E8"/>
+      <stop offset="100%" stop-color="#01ACFA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="440" rx="32" fill="url(#bgPy)"/>
+
+  <!-- Flowing ambient curves -->
+  <circle cx="315" cy="95" r="95" fill="url(#glowPy)"/>
+  <path d="M-20 315 C 85 255, 195 375, 420 275" stroke="#01DEF9" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+  <path d="M-20 345 C 110 285, 220 395, 420 305" stroke="#01ACFA" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Minimalist portrait silhouette -->
+  <path d="M88 440 C 88 345, 135 305, 200 305 C 265 305, 312 345, 312 440 Z" fill="url(#shirtPy)"/>
+  <path d="M168 292 C 168 322, 232 322, 232 292 L 226 258 L 174 258 Z" fill="#E8F4FF" fill-opacity="0.92"/>
+  <rect x="138" y="122" width="124" height="154" rx="62" fill="#F2F8FF"/>
+
+  <!-- Hair & glasses motif -->
+  <path d="M138 182 C 138 128, 174 108, 204 110 C 242 112, 264 136, 262 182 C 250 156, 228 144, 198 146 C 170 148, 152 160, 138 182 Z" fill="#0A2149"/>
+  <rect x="155" y="184" width="38" height="26" rx="10" stroke="#0A2149" stroke-width="4" fill="#01DEF9" fill-opacity="0.16"/>
+  <rect x="207" y="184" width="38" height="26" rx="10" stroke="#0A2149" stroke-width="4" fill="#01DEF9" fill-opacity="0.16"/>
+  <line x1="193" y1="196" x2="207" y2="196" stroke="#0A2149" stroke-width="4" stroke-linecap="round"/>
+  <path d="M182 232 C 192 242, 208 242, 218 232" stroke="#0A2149" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Subtle code badge -->
+  <rect x="28" y="28" width="124" height="36" rx="18" fill="#0A2149" fill-opacity="0.65" stroke="#01DEF9" stroke-opacity="0.5"/>
+  <text x="90" y="51" text-anchor="middle" fill="#01DEF9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">py · django</text>
+
+  <!-- Photo placeholder note -->
+  <text x="200" y="416" text-anchor="middle" fill="#E8F6FF" fill-opacity="0.72" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500">Replace with your photo</text>
+</svg>

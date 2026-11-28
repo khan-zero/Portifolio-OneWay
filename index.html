@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OneWay Codingo — Python &amp; Node.js Software Engineering</title>
+  <meta
+    name="description"
+    content="OneWay Coding is a minimalist software engineering studio led by Python/Django and JavaScript/Node.js specialists building fast, scalable digital products."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Minimalist Pill Navbar -->
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Main navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="12" fill="url(#logoGrad)" />
+            <path
+              d="M9 18C9 13.5 12.8 11 17 11H24.5M24.5 11L21 7.5M24.5 11L21 14.5"
+              stroke="#FFFFFF"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M27 18C27 22.5 23.2 25 19 25H11.5"
+              stroke="#01DEF9"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0A2149" />
+                <stop offset="1" stop-color="#0485E8" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">OneWay <strong>Codingo</strong></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#engineers">Engineers</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#flow">Workflow</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">Let&rsquo;s Talk</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- Ambient glowing orbs & flowing curved lines -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <svg class="hero-curves" viewBox="0 0 1440 620" preserveAspectRatio="none" fill="none">
+          <path
+            class="flow-path flow-path--a"
+            d="M-80 430 C 260 220, 560 540, 920 300 C 1140 155, 1320 220, 1520 120"
+            stroke="url(#curveGradA)"
+            stroke-width="2.5"
+            stroke-linecap="round"
+          />
+          <path
+            class="flow-path flow-path--b"
+            d="M-80 510 C 310 310, 620 590, 980 370 C 1190 245, 1340 290, 1520 205"
+            stroke="url(#curveGradB)"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <defs>
+            <linearGradient id="curveGradA" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0485E8" stop-opacity="0.15" />
+              <stop offset="50%" stop-color="#01DEF9" stop-opacity="0.85" />
+              <stop offset="100%" stop-color="#01ACFA" stop-opacity="0.2" />
+            </linearGradient>
+            <linearGradient id="curveGradB" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#01ACFA" stop-opacity="0.1" />
+              <stop offset="55%" stop-color="#0485E8" stop-opacity="0.7" />
+              <stop offset="100%" stop-color="#01DEF9" stop-opacity="0.25" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Python / Django &middot; JavaScript / Node.js
+        </div>
+
+        <h1 class="hero-title">
+          Forward Only<br />
+          <span class="text-flow">One smooth direction</span> to forward.
+        </h1>
+
+        <p class="hero-subtitle">
+          OneWay Coding is a focused software development studio pairing
+          battle-tested Python &amp; Django backends with fast, event-driven Node.js systems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a Project</a>
+          <a href="#engineers" class="btn btn-ghost">Meet the Engineers</a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Core capabilities">
+          <div class="metric-pill">
+            <span class="metric-dot metric-dot--aqua"></span>
+            Clean APIs &amp; Architecture
+          </div>
+          <div class="metric-pill">
+            <span class="metric-dot metric-dot--blue"></span>
+            Full-Stack Delivery
+          </div>
+          <div class="metric-pill">
+            <span class="metric-dot metric-dot--turq"></span>
+            Built to Scale
+          </div>
+        </div>
+      </div>
+
+      <!-- Smooth curved wave transition -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none" fill="none">
+          <path
+            d="M0 40 C 340 115, 720 -15, 1120 55 C 1270 82, 1370 72, 1440 48 L 1440 110 L 0 110 Z"
+            fill="#F6FAFF"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Engineers / Founders Section (2 Lively Profile Cards with Images) -->
+    <section id="engineers" class="section engineers-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">The Duo Behind OneWay Coding</span>
+          <h2>Two specialists. One cohesive build.</h2>
+          <p>
+            You get direct collaboration with both engineers—combining structured Django
+            engineering with real-time Node.js performance.
+          </p>
+        </div>
+
+        <div class="engineers-stage">
+          <!-- Animated curved SVG connector linking both founders on desktop -->
+          <svg class="synergy-curve" viewBox="0 0 1000 180" fill="none" aria-hidden="true">
+            <path
+              class="synergy-line"
+              d="M 240 90 C 390 15, 610 165, 760 90"
+              stroke="url(#synergyGrad)"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <defs>
+              <linearGradient id="synergyGrad" x1="240" y1="90" x2="760" y2="90" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0485E8" />
+                <stop offset="50%" stop-color="#01DEF9" />
+                <stop offset="100%" stop-color="#01ACFA" />
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <div class="engineers-grid">
+            <!-- CARD 1: Your Profile (Python / Django) -->
+            <!-- TIP: Replace images/python-engineer.svg with your own photo (e.g. images/your-photo.jpg) and update your name & bio below -->
+            <article class="engineer-card engineer-card--python">
+              <div class="portrait-wrap">
+                <img
+                  src="images/khan_zero.png"
+                  alt="Python and Django Backend Engineer at OneWay Coding"
+                  class="portrait-img"
+                />
+                <span class="floating-tag floating-tag--aqua">
+                  <span class="tag-dot"></span>
+                  Python &middot; Django
+                </span>
+              </div>
+
+              <div class="engineer-body">
+                <div class="engineer-header">
+                  <div>
+                    <h3>Your Name</h3>
+                    <p class="engineer-role">Co-Founder &middot; Python &amp; Django Specialist</p>
+                  </div>
+                  <span class="status-pill">Backend Lead</span>
+                </div>
+
+                <p class="engineer-bio">
+                  Designs resilient backend foundations, clean data models, and secure REST &amp;
+                  GraphQL APIs with Django—turning complex business logic into dependable software.
+                </p>
+
+                <ul class="stack-pills" aria-label="Python specialist skills">
+                  <li>Django &amp; DRF</li>
+                  <li>PostgreSQL</li>
+                  <li>Celery &amp; Redis</li>
+                  <li>API Security</li>
+                </ul>
+
+                <div class="pairing-note">
+                  <span class="pairing-arrow" aria-hidden="true">&rarr;</span>
+                  Pairs Django&rsquo;s structured core with Node.js real-time services
+                </div>
+              </div>
+            </article>
+
+            <!-- CARD 2: Your Friend's Profile (JavaScript / Node.js) -->
+            <!-- TIP: Replace images/nodejs-engineer.svg with your friend's photo (e.g. images/friend-photo.jpg) and update their name & bio below -->
+            <article class="engineer-card engineer-card--node">
+              <div class="portrait-wrap">
+                <img
+                  src="images/nodejs-engineer.svg"
+                  alt="JavaScript and Node.js Engineer at OneWay Coding"
+                  class="portrait-img"
+                />
+                <span class="floating-tag floating-tag--blue">
+                  <span class="tag-dot"></span>
+                  JavaScript &middot; Node.js
+                </span>
+              </div>
+
+              <div class="engineer-body">
+                <div class="engineer-header">
+                  <div>
+                    <h3>Friend&rsquo;s Name</h3>
+                    <p class="engineer-role">Co-Founder &middot; JavaScript &amp; Node.js Specialist</p>
+                  </div>
+                  <span class="status-pill status-pill--node">JS Lead</span>
+                </div>
+
+                <p class="engineer-bio">
+                  Builds high-concurrency Node.js services, responsive interfaces, and event-driven
+                  microservices—keeping every user interaction instant and fluid.
+                </p>
+
+                <ul class="stack-pills" aria-label="JavaScript specialist skills">
+                  <li>Node.js &amp; Express</li>
+                  <li>TypeScript</li>
+                  <li>WebSockets</li>
+                  <li>Modern UI</li>
+                </ul>
+
+                <div class="pairing-note">
+                  <span class="pairing-arrow" aria-hidden="true">&rarr;</span>
+                  Connects reactive frontends seamlessly to Python APIs
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What We Craft</span>
+          <h2>Focused software engineering, without the bloat.</h2>
+          <p>
+            Every system is architected for clarity, speed, and easy maintenance from day one.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect width="40" height="40" rx="14" fill="#0485E8" fill-opacity="0.12" />
+                <path
+                  d="M12 15C12 13.3 13.3 12 15 12H25C26.7 12 28 13.3 28 15V18C28 19.7 26.7 21 25 21H15C13.3 21 12 19.7 12 18V15Z"
+                  stroke="#0485E8"
+                  stroke-width="2"
+                />
+                <path
+                  d="M12 24.5C12 23.1 13.1 22 14.5 22H25.5C26.9 22 28 23.1 28 24.5V26.5C28 27.9 26.9 29 25.5 29H14.5C13.1 29 12 27.9 12 26.5V24.5Z"
+                  stroke="#01ACFA"
+                  stroke-width="2"
+                />
+              </svg>
+            </div>
+            <h3>Django Backend Systems</h3>
+            <p>
+              Secure authentication, clean database schemas, admin workflows, and scalable REST
+              APIs built for real-world traffic.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect width="40" height="40" rx="14" fill="#01DEF9" fill-opacity="0.16" />
+                <path
+                  d="M12 25C15 17 20 23 23 15C24.5 11.5 27.5 13 28 15"
+                  stroke="#01ACFA"
+                  stroke-width="2.3"
+                  stroke-linecap="round"
+                />
+                <circle cx="12" cy="25" r="2.5" fill="#0485E8" />
+                <circle cx="28" cy="15" r="2.5" fill="#01DEF9" />
+              </svg>
+            </div>
+            <h3>Node.js &amp; Real-Time Apps</h3>
+            <p>
+              Non-blocking APIs, live dashboards, webhook pipelines, and fast JavaScript
+              experiences engineered for low latency.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect width="40" height="40" rx="14" fill="#01ACFA" fill-opacity="0.14" />
+                <path
+                  d="M14 20L18 24L27 15"
+                  stroke="#0485E8"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <rect
+                  x="10"
+                  y="10"
+                  width="20"
+                  height="20"
+                  rx="8"
+                  stroke="#01ACFA"
+                  stroke-width="2"
+                />
+              </svg>
+            </div>
+            <h3>Full-Cycle Product Builds</h3>
+            <p>
+              From MVP architecture to deployment and automation—clean documentation, tested code,
+              and reliable handoff.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimalist Curved Workflow Section -->
+    <section id="flow" class="section flow-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How We Ship</span>
+          <h2>Simple flow. Zero friction.</h2>
+        </div>
+
+        <div class="flow-track">
+          <svg class="flow-connector" viewBox="0 0 1000 90" fill="none" aria-hidden="true">
+            <path
+              class="flow-connector-path"
+              d="M 80 45 C 240 5, 360 85, 500 45 C 640 5, 760 85, 920 45"
+              stroke="url(#trackGrad)"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <defs>
+              <linearGradient id="trackGrad" x1="80" y1="45" x2="920" y2="45" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0485E8" />
+                <stop offset="50%" stop-color="#01DEF9" />
+                <stop offset="100%" stop-color="#01ACFA" />
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <div class="flow-steps">
+            <div class="flow-step">
+              <span class="step-num">01</span>
+              <h3>Scope</h3>
+              <p>We map goals, data models, and system boundaries clearly before writing a line.</p>
+            </div>
+
+            <div class="flow-step">
+              <span class="step-num">02</span>
+              <h3>Build</h3>
+              <p>Python/Django and Node.js move in parallel with tight feedback and clean commits.</p>
+            </div>
+
+            <div class="flow-step">
+              <span class="step-num">03</span>
+              <h3>Launch</h3>
+              <p>Automated checks, smooth deployment, and a codebase ready for future growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA & Footer -->
+    <section id="contact" class="cta-footer-wrap">
+      <div class="wave-divider wave-divider--top" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none" fill="none">
+          <path
+            d="M0 52 C 360 -12, 740 112, 1140 36 C 1280 10, 1380 24, 1440 52 L 1440 110 L 0 110 Z"
+            fill="#0A2149"
+          />
+        </svg>
+      </div>
+
+      <div class="cta-section">
+        <div class="container">
+          <div class="cta-card">
+            <span class="eyebrow eyebrow--light">Ready when you are</span>
+            <h2>Have an idea or product to build?</h2>
+            <p>
+              Tell us what you&rsquo;re launching and let&rsquo;s craft it cleanly with Python &amp;
+              JavaScript.
+            </p>
+            <div class="cta-actions">
+              <a href="mailto:coding@one-way.com" class="btn btn-aqua">coding@one-way.com</a>
+              <a href="#engineers" class="btn btn-outline-light">View Team</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span class="footer-brand">OneWay <strong>Coding</strong></span>
+          <span class="footer-note">Python (Django) &middot; JavaScript (Node.js)</span>
+        </div>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

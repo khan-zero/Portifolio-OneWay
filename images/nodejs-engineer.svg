@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" fill="none">
+  <defs>
+    <linearGradient id="bgJs" x1="400" y1="0" x2="0" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2149"/>
+      <stop offset="55%" stop-color="#0A3B7A"/>
+      <stop offset="100%" stop-color="#01ACFA"/>
+    </linearGradient>
+    <linearGradient id="glowJs" x1="340" y1="40" x2="60" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#01DEF9" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0485E8" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="shirtJs" x1="110" y1="280" x2="290" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#01ACFA"/>
+      <stop offset="100%" stop-color="#01DEF9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="440" rx="32" fill="url(#bgJs)"/>
+
+  <!-- Flowing ambient curves -->
+  <circle cx="88" cy="105" r="95" fill="url(#glowJs)"/>
+  <path d="M-20 275 C 120 355, 240 245, 420 325" stroke="#01DEF9" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M-20 305 C 135 385, 255 275, 420 355" stroke="#0485E8" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Minimalist portrait silhouette -->
+  <path d="M88 440 C 88 345, 135 305, 200 305 C 265 305, 312 345, 312 440 Z" fill="url(#shirtJs)"/>
+  <path d="M168 292 C 168 322, 232 322, 232 292 L 226 258 L 174 258 Z" fill="#E8F4FF" fill-opacity="0.92"/>
+  <rect x="138" y="124" width="124" height="152" rx="62" fill="#F2F8FF"/>
+
+  <!-- Hair & expression -->
+  <path d="M134 176 C 132 124, 168 102, 204 106 C 244 110, 268 134, 264 178 C 254 148, 224 134, 194 140 C 164 146, 146 156, 134 176 Z" fill="#0A2149"/>
+  <circle cx="176" cy="194" r="5" fill="#0A2149"/>
+  <circle cx="224" cy="194" r="5" fill="#0A2149"/>
+  <path d="M180 230 C 192 243, 208 243, 220 230" stroke="#0A2149" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Subtle code badge -->
+  <rect x="248" y="28" width="124" height="36" rx="18" fill="#0A2149" fill-opacity="0.65" stroke="#01DEF9" stroke-opacity="0.5"/>
+  <text x="310" y="51" text-anchor="middle" fill="#01DEF9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">js · node.js</text>
+
+  <!-- Photo placeholder note -->
+  <text x="200" y="416" text-anchor="middle" fill="#0A2149" fill-opacity="0.78" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Replace with friend's photo</text>
+</svg>
