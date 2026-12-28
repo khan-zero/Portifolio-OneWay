@@ -3,11 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OneWay Codingo — Python &amp; Node.js Software Engineering</title>
+  <title>OneWay Coding — Python/Django &amp; Node.js Software Studio</title>
   <meta
     name="description"
-    content="OneWay Coding is a minimalist software engineering studio led by Python/Django and JavaScript/Node.js specialists building fast, scalable digital products."
+    content="OneWay Coding is a two-engineer software studio led by Saidabbosxon Qambarov (Python/Django) and Ibroximbek (JavaScript/Node.js), building fast, scalable digital products."
   />
+
+  <!-- Open Graph / Social Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="OneWay Coding — Python/Django &amp; Node.js Software Studio" />
+  <meta
+    property="og:description"
+    content="Direct senior execution from two specialists: resilient Python &amp; Django backends paired with fast, event-driven Node.js systems."
+  />
+  <meta property="og:url" content="https://one-way.uz" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0A192F" />
+
+  <!-- Official 3-Dash Forward Arrow Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Crect width='40' height='40' rx='10' fill='%230A192F'/%3E%3Crect x='9' y='11.5' width='12' height='3.2' rx='1.6' fill='%231E88E5'/%3E%3Crect x='6' y='18.4' width='17' height='3.2' rx='1.6' fill='%2300BFFF'/%3E%3Crect x='9' y='25.3' width='12' height='3.2' rx='1.6' fill='%231E88E5'/%3E%3Cpath d='M21 9.5L32.5 20L21 30.5H25.8L36 20L25.8 9.5H21Z' fill='%2300BFFF'/%3E%3C/svg%3E"
+  />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -17,51 +36,73 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a href="#top" class="skip-link">Skip to main content</a>
+
   <!-- Floating Minimalist Pill Navbar -->
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <nav class="nav-pill" aria-label="Main navigation">
       <a href="#top" class="brand">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none">
-            <rect width="36" height="36" rx="12" fill="url(#logoGrad)" />
-            <path
-              d="M9 18C9 13.5 12.8 11 17 11H24.5M24.5 11L21 7.5M24.5 11L21 14.5"
-              stroke="#FFFFFF"
-              stroke-width="2.4"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-            <path
-              d="M27 18C27 22.5 23.2 25 19 25H11.5"
-              stroke="#01DEF9"
-              stroke-width="2.4"
-              stroke-linecap="round"
-            />
+          <svg viewBox="0 0 40 36" fill="none">
             <defs>
-              <linearGradient id="logoGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#0A2149" />
-                <stop offset="1" stop-color="#0485E8" />
+              <linearGradient id="onewayDashGrad" x1="4" y1="18" x2="36" y2="18" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1E88E5" />
+                <stop offset="100%" stop-color="#00BFFF" />
+              </linearGradient>
+              <linearGradient id="onewayChevronGrad" x1="20" y1="6" x2="36" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1E88E5" />
+                <stop offset="50%" stop-color="#00BFFF" />
+                <stop offset="100%" stop-color="#1E88E5" />
               </linearGradient>
             </defs>
+            <rect x="7" y="9" width="12.5" height="3.4" rx="1.7" fill="url(#onewayDashGrad)" />
+            <rect x="3" y="16.3" width="19" height="3.4" rx="1.7" fill="#00BFFF" />
+            <rect x="7" y="23.6" width="12.5" height="3.4" rx="1.7" fill="url(#onewayDashGrad)" />
+            <path d="M20.5 6.5L32.5 18L20.5 29.5H26L37 18L26 6.5H20.5Z" fill="url(#onewayChevronGrad)" />
           </svg>
         </span>
-        <span class="brand-text">OneWay <strong>Codingo</strong></span>
+        <span class="brand-text">OneWay <strong>Coding</strong></span>
       </a>
 
       <ul class="nav-links">
         <li><a href="#engineers">Engineers</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#flow">Workflow</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
 
-      <a href="#contact" class="nav-cta">Let&rsquo;s Talk</a>
+      <div class="nav-right">
+        <a href="#contact" class="nav-cta">Let&rsquo;s Talk</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#engineers">Engineers</a>
+      <a href="#work">Selected Work</a>
+      <a href="#services">Services</a>
+      <a href="#flow">Workflow</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="mobile-drawer-cta">Start a Project</a>
+    </div>
   </header>
 
   <main id="top">
     <!-- Hero Section -->
     <section class="hero">
-      <!-- Ambient glowing orbs & flowing curved lines -->
       <div class="hero-backdrop" aria-hidden="true">
         <div class="orb orb-one"></div>
         <div class="orb orb-two"></div>
@@ -98,36 +139,36 @@
       <div class="container hero-inner">
         <div class="hero-badge">
           <span class="pulse-dot" aria-hidden="true"></span>
-          Python / Django &middot; JavaScript / Node.js
+          Available for Projects &middot; Tashkent (UTC+5) &amp; Remote
         </div>
 
         <h1 class="hero-title">
-          Forward Only<br />
-          <span class="text-flow">One smooth direction</span> to forward.
+          Forward Only.<br />
+          <span class="text-flow">One smooth direction forward.</span>
         </h1>
 
         <p class="hero-subtitle">
-          OneWay Coding is a focused software development studio pairing
-          battle-tested Python &amp; Django backends with fast, event-driven Node.js systems.
+          OneWay Coding is a two-engineer software studio pairing battle-tested Python &amp; Django
+          backends with fast, event-driven Node.js systems. Direct senior execution, zero agency bloat.
         </p>
 
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Start a Project</a>
-          <a href="#engineers" class="btn btn-ghost">Meet the Engineers</a>
+          <a href="#work" class="btn btn-ghost">View Selected Work</a>
         </div>
 
-        <div class="hero-metrics" aria-label="Core capabilities">
+        <div class="hero-metrics" aria-label="Studio guarantees">
           <div class="metric-pill">
             <span class="metric-dot metric-dot--aqua"></span>
-            Clean APIs &amp; Architecture
+            Direct Co-Founder Execution
           </div>
           <div class="metric-pill">
             <span class="metric-dot metric-dot--blue"></span>
-            Full-Stack Delivery
+            Clean Architecture &amp; CI/CD
           </div>
           <div class="metric-pill">
             <span class="metric-dot metric-dot--turq"></span>
-            Built to Scale
+            100% Client IP Ownership
           </div>
         </div>
       </div>
@@ -143,20 +184,19 @@
       </div>
     </section>
 
-    <!-- Engineers / Founders Section (2 Lively Profile Cards with Images) -->
+    <!-- Engineers / Founders Section -->
     <section id="engineers" class="section engineers-section">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="eyebrow">The Duo Behind OneWay Coding</span>
           <h2>Two specialists. One cohesive build.</h2>
           <p>
-            You get direct collaboration with both engineers—combining structured Django
-            engineering with real-time Node.js performance.
+            No account managers or junior hand-offs. You collaborate directly with both co-founders
+            from architecture to production launch.
           </p>
         </div>
 
         <div class="engineers-stage">
-          <!-- Animated curved SVG connector linking both founders on desktop -->
           <svg class="synergy-curve" viewBox="0 0 1000 180" fill="none" aria-hidden="true">
             <path
               class="synergy-line"
@@ -175,13 +215,15 @@
           </svg>
 
           <div class="engineers-grid">
-            <!-- CARD 1: Your Profile (Python / Django) -->
-            <!-- TIP: Replace images/python-engineer.svg with your own photo (e.g. images/your-photo.jpg) and update your name & bio below -->
-            <article class="engineer-card engineer-card--python">
+            <!-- CARD 1: Saidabbosxon Qambarov (Python / Django) -->
+            <article class="engineer-card engineer-card--python reveal">
               <div class="portrait-wrap">
                 <img
-                  src="images/khan_zero.png"
-                  alt="Python and Django Backend Engineer at OneWay Coding"
+                  src="images/khan_zero.webp"
+                  alt="Saidabbosxon Qambarov — Co-Founder and Python/Django Backend Lead at OneWay Coding"
+                  width="900"
+                  height="810"
+                  decoding="async"
                   class="portrait-img"
                 />
                 <span class="floating-tag floating-tag--aqua">
@@ -193,7 +235,7 @@
               <div class="engineer-body">
                 <div class="engineer-header">
                   <div>
-                    <h3>Your Name</h3>
+                    <h3>Saidabbosxon Qambarov</h3>
                     <p class="engineer-role">Co-Founder &middot; Python &amp; Django Specialist</p>
                   </div>
                   <span class="status-pill">Backend Lead</span>
@@ -201,30 +243,61 @@
 
                 <p class="engineer-bio">
                   Designs resilient backend foundations, clean data models, and secure REST &amp;
-                  GraphQL APIs with Django—turning complex business logic into dependable software.
+                  GraphQL APIs with Django&mdash;turning complex business logic into dependable software.
                 </p>
 
                 <ul class="stack-pills" aria-label="Python specialist skills">
                   <li>Django &amp; DRF</li>
                   <li>PostgreSQL</li>
-                  <li>Celery &amp; Redis</li>
-                  <li>API Security</li>
+                  <li>OpenCV</li>
+                  <li>Automation</li>
                 </ul>
 
-                <div class="pairing-note">
-                  <span class="pairing-arrow" aria-hidden="true">&rarr;</span>
-                  Pairs Django&rsquo;s structured core with Node.js real-time services
+                <div class="engineer-footer">
+                  <div class="social-row">
+                    <a
+                      href="https://github.com/khan-zero"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="Saidabbosxon Qambarov on GitHub"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                      </svg>
+                      GitHub
+                    </a>
+                    <a
+                      href="https://www.linkedin.com/in/saidabbosxon-qambarov-787950262/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="Saidabbosxon Qambarov on LinkedIn"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                      </svg>
+                      LinkedIn
+                    </a>
+                  </div>
+
+                  <div class="pairing-note">
+                    <span class="pairing-arrow" aria-hidden="true">&rarr;</span>
+                    Pairs Django&rsquo;s structured core with Node.js real-time services
+                  </div>
                 </div>
               </div>
             </article>
 
-            <!-- CARD 2: Your Friend's Profile (JavaScript / Node.js) -->
-            <!-- TIP: Replace images/nodejs-engineer.svg with your friend's photo (e.g. images/friend-photo.jpg) and update their name & bio below -->
-            <article class="engineer-card engineer-card--node">
+            <!-- CARD 2: Ibroximbek (JavaScript / Node.js) -->
+            <article class="engineer-card engineer-card--node reveal">
               <div class="portrait-wrap">
                 <img
-                  src="images/nodejs-engineer.svg"
-                  alt="JavaScript and Node.js Engineer at OneWay Coding"
+                  src="images/ibrohimbek-portrait.webp"
+                  alt="Ibroximbek — Co-Founder and JavaScript/Node.js Lead at OneWay Coding"
+                  width="900"
+                  height="810"
+                  decoding="async"
                   class="portrait-img"
                 />
                 <span class="floating-tag floating-tag--blue">
@@ -236,7 +309,7 @@
               <div class="engineer-body">
                 <div class="engineer-header">
                   <div>
-                    <h3>Friend&rsquo;s Name</h3>
+                    <h3>Ibroximbek</h3>
                     <p class="engineer-role">Co-Founder &middot; JavaScript &amp; Node.js Specialist</p>
                   </div>
                   <span class="status-pill status-pill--node">JS Lead</span>
@@ -244,7 +317,7 @@
 
                 <p class="engineer-bio">
                   Builds high-concurrency Node.js services, responsive interfaces, and event-driven
-                  microservices—keeping every user interaction instant and fluid.
+                  microservices&mdash;keeping every user interaction instant and fluid.
                 </p>
 
                 <ul class="stack-pills" aria-label="JavaScript specialist skills">
@@ -254,9 +327,51 @@
                   <li>Modern UI</li>
                 </ul>
 
-                <div class="pairing-note">
-                  <span class="pairing-arrow" aria-hidden="true">&rarr;</span>
-                  Connects reactive frontends seamlessly to Python APIs
+                <div class="engineer-footer">
+                  <div class="social-row">
+                    <a
+                      href="https://github.com/Ibrohimbek-Muhammadmusayev"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="Ibroximbek on GitHub"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                      </svg>
+                      GitHub
+                    </a>
+                    <a
+                      href="https://www.linkedin.com/in/ibrohimbek-muhammadmusayev-7b8b022a9/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="Ibroximbek on LinkedIn"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                      </svg>
+                      LinkedIn
+                    </a>
+                    <a
+                      href="https://www.ibrahimbek.uz/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="Ibroximbek personal website"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                      </svg>
+                      ibrahimbek.uz
+                    </a>
+                  </div>
+
+                  <div class="pairing-note">
+                    <span class="pairing-arrow" aria-hidden="true">&rarr;</span>
+                    Connects reactive frontends seamlessly to Python APIs
+                  </div>
                 </div>
               </div>
             </article>
@@ -265,10 +380,81 @@
       </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Selected Work / Case Studies Section -->
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Selected Work</span>
+          <h2>Production systems we&rsquo;ve engineered.</h2>
+          <p>
+            From custom computer-vision pipelines and payment backends to zero-setup desktop
+            automation shipped via CI/CD.
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <!-- Case Study 1 -->
+          <article class="work-card reveal">
+            <div class="work-top">
+              <span class="work-category">Image &amp; Mobile API</span>
+              <span class="work-badge">Backend + AI</span>
+            </div>
+            <h3>Dodo Studio (SmartPhotoBackend)</h3>
+            <p class="work-desc">
+              Automated image-processing pipeline and backend for product photography enhancement
+              and AI-driven visual feedback.
+            </p>
+            <ul class="stack-pills work-stack" aria-label="Dodo Studio tech stack">
+              <li>Django</li>
+              <li>Flutter</li>
+              <li>OpenCV / Pillow</li>
+            </ul>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="work-card reveal">
+            <div class="work-top">
+              <span class="work-category">Desktop &amp; CI/CD</span>
+              <span class="work-badge">Desktop EXE</span>
+            </div>
+            <h3>LoadHunter / Telegram Broadcaster</h3>
+            <p class="work-desc">
+              Multi-threaded desktop automation and filtering tools packaged as standalone
+              executables via automated CI/CD builds.
+            </p>
+            <ul class="stack-pills work-stack" aria-label="LoadHunter tech stack">
+              <li>Python</li>
+              <li>CustomTkinter</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article class="work-card reveal">
+            <div class="work-top">
+              <span class="work-category">Logistics &amp; Payments</span>
+              <span class="work-badge">Production</span>
+            </div>
+            <h3>OneWay Logistics Platform</h3>
+            <p class="work-desc">
+              High-throughput logistics order ecosystem with real-time routing, dispatch APIs, and
+              Stripe payment flows.
+            </p>
+            <ul class="stack-pills work-stack" aria-label="OneWay tech stack">
+              <li>Django</li>
+              <li>REST Framework</li>
+              <li>PostgreSQL</li>
+              <li>Stripe</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Engagement Models Section -->
     <section id="services" class="section services-section">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="eyebrow">What We Craft</span>
           <h2>Focused software engineering, without the bloat.</h2>
           <p>
@@ -277,7 +463,7 @@
         </div>
 
         <div class="services-grid">
-          <article class="service-card">
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 40 40" fill="none">
                 <rect width="40" height="40" rx="14" fill="#0485E8" fill-opacity="0.12" />
@@ -295,12 +481,12 @@
             </div>
             <h3>Django Backend Systems</h3>
             <p>
-              Secure authentication, clean database schemas, admin workflows, and scalable REST
-              APIs built for real-world traffic.
+              Secure authentication, clean database schemas, admin workflows, Stripe billing, and
+              scalable REST APIs built for real-world traffic.
             </p>
           </article>
 
-          <article class="service-card">
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 40 40" fill="none">
                 <rect width="40" height="40" rx="14" fill="#01DEF9" fill-opacity="0.16" />
@@ -316,12 +502,12 @@
             </div>
             <h3>Node.js &amp; Real-Time Apps</h3>
             <p>
-              Non-blocking APIs, live dashboards, webhook pipelines, and fast JavaScript
-              experiences engineered for low latency.
+              Non-blocking APIs, live dashboards, WebSocket streams, webhook pipelines, and fast
+              JavaScript experiences engineered for low latency.
             </p>
           </article>
 
-          <article class="service-card">
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 40 40" fill="none">
                 <rect width="40" height="40" rx="14" fill="#01ACFA" fill-opacity="0.14" />
@@ -343,12 +529,28 @@
                 />
               </svg>
             </div>
-            <h3>Full-Cycle Product Builds</h3>
+            <h3>Automation &amp; Full-Cycle Builds</h3>
             <p>
-              From MVP architecture to deployment and automation—clean documentation, tested code,
-              and reliable handoff.
+              From MVP architecture to custom Python desktop utilities, CI/CD packaging, automated
+              tests, and clean production handoff.
             </p>
           </article>
+        </div>
+
+        <!-- Engagement Models -->
+        <div class="engagement-bar reveal">
+          <div class="engagement-item">
+            <span class="engagement-label">01 &middot; MVP Sprint (4&ndash;6 Weeks)</span>
+            <p>Fixed-scope build from schema design to live deployment.</p>
+          </div>
+          <div class="engagement-item">
+            <span class="engagement-label">02 &middot; Dedicated Engineering Duo</span>
+            <p>Ongoing backend + frontend velocity embedded with your team.</p>
+          </div>
+          <div class="engagement-item">
+            <span class="engagement-label">03 &middot; Automation &amp; Rescue</span>
+            <p>Custom tools, payment/API integrations, or legacy cleanup.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -356,7 +558,7 @@
     <!-- Minimalist Curved Workflow Section -->
     <section id="flow" class="section flow-section">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <span class="eyebrow">How We Ship</span>
           <h2>Simple flow. Zero friction.</h2>
         </div>
@@ -380,22 +582,89 @@
           </svg>
 
           <div class="flow-steps">
-            <div class="flow-step">
+            <div class="flow-step reveal">
               <span class="step-num">01</span>
               <h3>Scope</h3>
-              <p>We map goals, data models, and system boundaries clearly before writing a line.</p>
+              <p>We map goals, data models, API contracts, and timelines clearly before writing a line.</p>
             </div>
 
-            <div class="flow-step">
+            <div class="flow-step reveal">
               <span class="step-num">02</span>
               <h3>Build</h3>
-              <p>Python/Django and Node.js move in parallel with tight feedback and clean commits.</p>
+              <p>Python/Django and Node.js move in parallel with weekly demos and clean Git commits.</p>
             </div>
 
-            <div class="flow-step">
+            <div class="flow-step reveal">
               <span class="step-num">03</span>
               <h3>Launch</h3>
-              <p>Automated checks, smooth deployment, and a codebase ready for future growth.</p>
+              <p>Automated CI checks, smooth deployment, full documentation, and clean IP handoff.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Standards & FAQ -->
+    <section id="faq" class="section faq-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Client Clarity</span>
+          <h2>Common questions, direct answers.</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Why work with a two-engineer studio instead of a large agency?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                With agencies, you pay for layers of project managers while junior developers write
+                the code. With OneWay Coding, you communicate directly with both co-founders who
+                design, write, and deploy your system.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Who owns the source code and intellectual property?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                You own 100% of the code, repositories, and assets from day one. We commit directly
+                to your GitHub/GitLab organization with clean documentation and zero lock-in.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do you handle timezones and communication?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                We are based in Tashkent, Uzbekistan (UTC+5), which overlaps smoothly with Europe,
+                the Middle East, and Asia. We provide async updates via Slack/Telegram and reply to
+                inquiries within 24 hours.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can you integrate with an existing codebase or team?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Yes. Whether you need a new Django API alongside an existing Node.js frontend,
+                Stripe/payment integration, or standalone Python automation tools, we adapt cleanly
+                to your stack.
+              </p>
             </div>
           </div>
         </div>
@@ -415,28 +684,113 @@
 
       <div class="cta-section">
         <div class="container">
-          <div class="cta-card">
-            <span class="eyebrow eyebrow--light">Ready when you are</span>
-            <h2>Have an idea or product to build?</h2>
-            <p>
-              Tell us what you&rsquo;re launching and let&rsquo;s craft it cleanly with Python &amp;
-              JavaScript.
-            </p>
-            <div class="cta-actions">
-              <a href="mailto:coding@one-way.com" class="btn btn-aqua">coding@one-way.com</a>
-              <a href="#engineers" class="btn btn-outline-light">View Team</a>
+          <div class="cta-grid">
+            <div class="cta-info">
+              <span class="eyebrow eyebrow--light">Ready when you are</span>
+              <h2>Have an idea or product to build?</h2>
+              <p>
+                Tell us what you&rsquo;re launching. We&rsquo;ll reply within 24 hours with a clear
+                technical perspective and next steps.
+              </p>
+
+              <div class="contact-meta">
+                <div class="meta-row">
+                  <span class="meta-label">Location</span>
+                  <span>Tashkent, Uzbekistan (UTC+5) &middot; Worldwide Remote</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Direct Email</span>
+                  <div class="email-copy-wrap">
+                    <a href="mailto:coding@one-way.com" class="email-link">coding@one-way.com</a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      id="copyEmailBtn"
+                      data-email="coding@one-way.com"
+                      aria-label="Copy email address"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </div>
+              </div>
             </div>
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <label for="clientName">Your Name</label>
+                <input type="text" id="clientName" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-row">
+                <label for="clientEmail">Your Email</label>
+                <input type="email" id="clientEmail" name="email" placeholder="you@company.com" required />
+              </div>
+              <div class="form-row">
+                <span class="form-label" id="scopeLabel">Project Scope</span>
+                <div class="scope-pills" role="radiogroup" aria-labelledby="scopeLabel">
+                  <label class="scope-pill">
+                    <input type="radio" name="scope" value="MVP Build (4-6 Weeks)" checked />
+                    <span>MVP Build</span>
+                  </label>
+                  <label class="scope-pill">
+                    <input type="radio" name="scope" value="Django Backend / API" />
+                    <span>Django API</span>
+                  </label>
+                  <label class="scope-pill">
+                    <input type="radio" name="scope" value="Node.js / Real-Time App" />
+                    <span>Node.js App</span>
+                  </label>
+                  <label class="scope-pill">
+                    <input type="radio" name="scope" value="Python Automation / Desktop Tool" />
+                    <span>Automation</span>
+                  </label>
+                  <label class="scope-pill">
+                    <input type="radio" name="scope" value="Dedicated Engineering Duo" />
+                    <span>Dedicated Duo</span>
+                  </label>
+                </div>
+              </div>
+              <div class="form-row">
+                <label for="projectBrief">Project Brief</label>
+                <textarea
+                  id="projectBrief"
+                  name="brief"
+                  rows="3"
+                  placeholder="Briefly describe what you want to build, timeline, or goals..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-aqua btn-full">Send Project Inquiry</button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
           </div>
         </div>
       </div>
 
       <footer class="site-footer">
         <div class="container footer-inner">
-          <span class="footer-brand">OneWay <strong>Coding</strong></span>
-          <span class="footer-note">Python (Django) &middot; JavaScript (Node.js)</span>
+          <a href="#top" class="footer-lockup" aria-label="ONEWAY Forward only — Back to top">
+            <svg class="footer-lockup-icon" viewBox="0 0 40 36" fill="none" aria-hidden="true">
+              <rect x="7" y="9" width="12.5" height="3.4" rx="1.7" fill="#1E88E5" />
+              <rect x="3" y="16.3" width="19" height="3.4" rx="1.7" fill="#00BFFF" />
+              <rect x="7" y="23.6" width="12.5" height="3.4" rx="1.7" fill="#1E88E5" />
+              <path d="M20.5 6.5L32.5 18L20.5 29.5H26L37 18L26 6.5H20.5Z" fill="#00BFFF" />
+            </svg>
+            <span class="footer-lockup-text">
+              <strong>ONEWAY</strong>
+              <small>Forward only.</small>
+            </span>
+          </a>
+          <span class="footer-note">&copy; <span id="yearNow">2026</span> OneWay Coding &middot; Tashkent, Uzbekistan (UTC+5)</span>
+          <div class="footer-links">
+            <a href="https://github.com/khan-zero" target="_blank" rel="noopener noreferrer">Saidabbosxon</a>
+            <a href="https://www.ibrahimbek.uz/" target="_blank" rel="noopener noreferrer">Ibroximbek</a>
+          </div>
         </div>
       </footer>
     </section>
   </main>
+
+  <script src="main.js"></script>
 </body>
 </html>
